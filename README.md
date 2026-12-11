@@ -39,6 +39,19 @@ This is descriptive exploratory analysis, not a causal study or a trading strate
 
 The notebook reports calculations from local input files when run. Do not treat descriptive patterns as investment signals.
 
+
+## Visual results
+
+### Average daily trading activity
+
+![Mean daily trade records by sentiment](images/mean-daily-trades-by-sentiment.svg)
+
+### Opening long vs short position share
+
+![Opening position share by sentiment](images/opening-position-share-by-sentiment.svg)
+
+These charts summarize the matched trade records in the supplied analysis dataset. They are descriptive and do not imply causation or provide trading advice.
+
 ## Tools
 
 Python, Pandas, Matplotlib, Jupyter Notebook.
